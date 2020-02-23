@@ -1,8 +1,7 @@
 ## 项目介绍
 
 * [基本配置](https://github.com/qingzengsong/Yolo_to_FPGA/wiki/%E5%9F%BA%E6%9C%AC%E9%85%8D%E7%BD%AE)
-    * [Install Kingfisher]()
-    * [Cheat Sheet]()
+* [每天工作任务](https://github.com/qingzengsong/Yolo_to_FPGA/wiki/%E4%BB%BB%E5%8A%A1%EF%BC%9A)    
 * [API Reference]()
 
 ## 量化
@@ -21,4 +20,9 @@
 
 * [Change Log]()
 
-## 上位机
+## host
+
+## reference
+* [文献] 
+* [参考代码]
+ 
