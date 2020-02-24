@@ -1,6 +1,7 @@
 ## 项目介绍
 
 * [基本配置](https://github.com/qingzengsong/Yolo_to_FPGA/wiki/%E5%9F%BA%E6%9C%AC%E9%85%8D%E7%BD%AE)
+  
 * [每天工作任务](https://github.com/qingzengsong/Yolo_to_FPGA/wiki/%E4%BB%BB%E5%8A%A1%EF%BC%9A)    
 * [API Reference]()
 
@@ -11,7 +12,8 @@
 * [量化验证](https://github.com/qingzengsong/Yolo_to_FPGA/wiki/%E9%87%8F%E5%8C%96%E8%AE%A1%E7%AE%97%E7%9A%84%E9%AA%8C%E8%AF%81)
 ## Yolo+Mobilenet
 
-* [FAQ]()
+* [目标检测基础]
+  ** [iou]()
 * [Ask a question]()
 * [Submit an issue]()
 * [Open a pull request]()
